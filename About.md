@@ -1,3 +1,5 @@
+
+
 ## Introduction
 This project aims to answer the question, "What does adobe.com v4 look like?" You might be asking what 1, 2, and 3 versions were. Here they are:
 
@@ -25,15 +27,17 @@ What makes blocks different from traditional AEM components is that they are muc
 With blocks, the HTML is provided by Helix and rendered based on the table in a doc. A developer only needs to be concerned with styling (CSS) and interactivity (JS). This lightness allows us to be less precious about block counts (formerly component bloat). This is especially true with dynamic block loading based on the content of the page.
 
 ### An author perspective
-With a pendulum swing back to engineering being responsible for views and interactivity, we have opened up authoring to more people. You no longer need to be trained in the ways of AEM and Dexter to be able to create a page. This opens up the possibility of adobe.com being able to support many more Business Units than ever before.
+With a pendulum swing back to engineering being responsible for views and interactivity, we have opened up authoring to more people. You no longer need to be trained in the ways of AEM and Dexter to be able to create a page. This opens up the possibility of adobe.com being able to support many more business units than ever before.
 
 ## Project Principles
 1. Start with content first. Never code and work backwards to content.
 2. Keep the content simple and obvious. Don't over think too many table cells.
 3. Content structure should be flat. Think in terms of big blocks (Marquee, Z-Pattern, Media Block, etc.). Don't get ultra modular like Dexter.
-4. Speed is king. If it's not fast, don't do it.
-5. Avoid chaining modules. Almost everything should be scripts.js -> module.js
-6. Content that will most likely load above the fold should be either put in the main styles.css or should be pre-loaded.
-7. Content that will be on every page (columns, typography) should be put in the main styles.css.
-8. Speed, simplicity, and lightness are preferred over libraries, dependencies, utilities, and tooling.
-9. Ever green browsers are preferred, but don't go out of your way to break IE11 (choosing grid instead of flexbox for no good reason).
+4. Don't immediately jump to blocks to solve a particular problem. You can have content outside of blocks.
+5. Speed is king. If it's not fast, don't do it.
+6. Avoid chaining modules. Almost everything should be scripts.js -> module.js
+7. Use JS to create more contextual class names instead of something like, `div > p:first-child > a` being in your CSS, it should just be, `cta`.
+8. Content that will most likely load above the fold should be either put in the main styles.css or should be pre-loaded.
+9. Content that will be on every page (columns, typography) should be put in the main styles.css.
+10. Speed, simplicity, and lightness are preferred over libraries, dependencies, utilities, and tooling.
+11. Ever green browsers are preferred, but don't go out of your way to break IE11 (choosing grid instead of flexbox for no good reason).
